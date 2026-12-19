@@ -12,10 +12,10 @@
 const mySkills = {
   languages: ['JavaScript', 'PHP', 'Python', 'TypeScript', 'Go'],
   frontend: ['React', 'Next.js', 'Vue'],
-  backend: ['Node.js', 'Django', 'FastAPI', 'Express'],
-  databases: ['MongoDB', 'MySQL', 'Redis'],
-  cloud: ['Vercel', 'Netlify'],
-  tools: ['Git', 'VS Code', 'Figma', 'Postman']
+  backend: ['Node.js', 'Nest.js', 'FastAPI', 'Express'],
+  databases: ['MongoDB', 'MySQL', 'PostgreSQL'],
+  cloud: ['Vercel', 'Netlify', 'VPS'],
+  tools: ['Git', 'VS Code', 'Figma', 'Opencode']
 }
 ```
 
